@@ -1,11 +1,11 @@
-# Generated with JReleaser 1.28.0-SNAPSHOT at 2026-11-23T13:33:39.8427766Z
+# Generated with JReleaser 1.28.0-SNAPSHOT at 2026-12-09T02:31:41.546411Z
 
 class Schemacrawler < Formula
   desc "Free database schema discovery and comprehension tool"
   homepage "https://www.schemacrawler.com/"
-  url "https://github.com/schemacrawler/SchemaCrawler-Installers/releases/download/v18.0.4/schemacrawler-18.0.4-bin.zip"
-  version "18.0.4"
-  sha256 "6aae74f94724c48c97aa8a4ef9d1f9d866137a54b8cdd95183c462454f8a4619"
+  url "https://github.com/schemacrawler/SchemaCrawler-Installers/releases/download/v18.0.5/schemacrawler-18.0.5-bin.zip"
+  version "18.0.5"
+  sha256 "4a330c80354193d03e008a8217f38d79657349d2269770dc0379ec1bf4c69dc2"
   license "EPL-1.0"
 
   depends_on "openjdk@17"
@@ -17,6 +17,6 @@ class Schemacrawler < Formula
 
   test do
     output = shell_output("#{bin}/schemacrawler --version")
-    assert_match "18.0.4", output
+    assert_match "18.0.5", output
   end
 end
